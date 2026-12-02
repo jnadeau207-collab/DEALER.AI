@@ -1,0 +1,55 @@
+# EXEMPLAR — shows the required level of precision. Status draft until a
+# parts-manager SME and the CPA sign it. Synthetic data only.
+id: SCN-PARTS-001
+title: Walk-in cash sale of one stocked part with sales tax
+requirements: [REQ-PARTS-010, REQ-PARTS-011, REQ-PARTS-020, REQ-PARTS-030]
+status: draft
+signed_by: null
+given:
+  tenant: synthetic-single-store
+  settings:
+    costing_method: WAC
+    tax.jurisdiction: SYN-STATE-A        # synthetic 5.5% general rate, parts taxable
+    tax.rate_bp: 550
+    price_level.default: Retail
+  items:
+    - item: SYN-OIL-FILTER-01
+      vendor: SYN-VENDOR-A
+      list_cents: 1299
+      matrix: none                        # sells at list
+  stock:
+    - { item: SYN-OIL-FILTER-01, store: MAIN, qty: 10, avg_cost_ucents: 650000000 }   # $6.50
+  customers: []                           # walk-in, no customer record
+when:
+  - command: CreatePartsInvoice
+    actor: { role: Staff }
+    payload: { store: MAIN, customer: walk_in }
+  - command: AddInvoiceLine
+    actor: { role: Staff }
+    payload: { item: SYN-OIL-FILTER-01, qty: 2 }
+  - command: PostPartsInvoice
+    actor: { role: Staff }
+    payload: { tenders: [ { type: cash, cents: 3000 } ] }
+then:
+  result: ok
+  state:
+    invoice: { status: Posted, subtotal_cents: 2598, tax_cents: 143, total_cents: 2741, change_due_cents: 259 }
+    stock: { item: SYN-OIL-FILTER-01, store: MAIN, qty: 8, avg_cost_ucents: 650000000 }
+  inventory_movements:
+    - { type: sale_pos, item: SYN-OIL-FILTER-01, qty: -2, extended_cents: -1300 }
+  journal:
+    - { account: 1010, dept: null, side: Debit,  cents: 2741, control: null }
+    - { account: 5400, dept: "04", side: Debit,  cents: 1300, control: null }
+    - { account: 4400, dept: "04", side: Credit, cents: 2598, control: null }
+    - { account: 2200, dept: null, side: Credit, cents: 143,  control: SYN-STATE-A }
+    - { account: 1300, dept: null, side: Credit, cents: 1300, control: SYN-OIL-FILTER-01 }
+  documents:
+    - { template: receipt.pos.v1, fields: { total: "27.41", tendered: "30.00", change: "2.59" } }
+  messages: []                            # walk-in: nothing sent
+  events: [PartsInvoicePosted, InventoryMoved, JournalPosted, CashDrawerTendered]
+forbidden:
+  - any write to 1300 not paired with an inventory movement
+  - tax computed per unit and summed (2 × 71 = 142) instead of on the line (143) unless setting tax.round=per_unit
+  - drawer kick when tender is not cash/check
+# OPEN QUESTION for SME (blocks signing): tax rounding basis in launch states —
+# per line, per invoice, or per unit? Exemplar assumes per line, half-up.

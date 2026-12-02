@@ -9,7 +9,15 @@ Doc map: research `docs/research/R-01..R-11` · doctrine `docs/doctrine/` ·
 architecture `docs/architecture/` · decisions `docs/adr/` · kernel
 `core/`.
 
-## Tranche 0 — Foundations (now)
+## Phase D — Platform Definition (now; blocks Tranche 1+)
+
+Per `READINESS_AUDIT.md`, the current docs are research-grade (~15–20% of a
+buildable definition). No feature build starts until the **Definition Gate**
+in `PLATFORM_DEFINITION_PROGRAM.md` passes. The build rules for agents are in
+`AGENT_BUILD_PROTOCOL.md`; decisions are in `DECISIONS.md`; progress is in
+`STATUS.md`.
+
+## Tranche 0 — Foundations (built; provisional until Phase D completes)
 
 Goal: the rails every feature runs on.
 

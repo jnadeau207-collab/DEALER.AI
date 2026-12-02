@@ -7,7 +7,9 @@
 | Doctrine | [`doctrine/`](doctrine) | **Normative** — chart of accounts, posting rules, state machines, command catalog, agent governance, tenancy & security, glossary |
 | Architecture | [`architecture/`](architecture) | System shape, data model, integrations |
 | Decisions | [`adr/`](adr) | Architecture decision records |
-| Plan | [`plan/MASTER_PLAN.md`](plan/MASTER_PLAN.md) | Tranches, exit gates, parity matrix |
+| Plan | [`plan/`](plan) | [Readiness audit](plan/READINESS_AUDIT.md) · [Definition program](plan/PLATFORM_DEFINITION_PROGRAM.md) · [Agent build protocol](plan/AGENT_BUILD_PROTOCOL.md) · [Decisions](plan/DECISIONS.md) · [Status](plan/STATUS.md) · [Master plan](plan/MASTER_PLAN.md) |
+| Specs | [`spec/`](spec) | Spec template, golden scenarios (frozen once signed) |
+| UX | [`ux/`](ux) | Screen inventory, design system (D-03) |
 | Research | [`research/`](research) | Descriptive domain research R-01 … R-11 |
 | Strategy | [`strategy/positioning.md`](strategy/positioning.md) | Market, differentiation, pricing hypothesis |
 
@@ -27,3 +29,6 @@ contract must update the doctrine in the same change (AGENTS §5).
 - [R-09 Counter ergonomics & hardware](research/09-counter-ergonomics-hardware.md)
 - [R-10 Migration & cutover](research/10-migration-cutover.md)
 - [R-11 Agent workflows](research/11-agent-workflows.md)
+- [R-12 Market archetypes & lessons](research/12-market-archetypes.md)
+- [R-13 UX: tablet selling, signing & documents](research/13-ux-tablet-signing-documents.md)
+- [R-14 Accounting depth](research/14-accounting-depth.md)

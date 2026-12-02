@@ -6,7 +6,7 @@ independent used units — where parts, serialized units, service, F&I,
 accounting, rentals, storage and e-commerce run on one provably correct
 ledger.
 
-**Status:** Tranche 0 (foundations). See [`docs/plan/MASTER_PLAN.md`](docs/plan/MASTER_PLAN.md).
+**Status:** Phase D — Platform Definition. Feature build is blocked until the Definition Gate passes; see [`docs/plan/READINESS_AUDIT.md`](docs/plan/READINESS_AUDIT.md).
 
 ## Principles
 Read [`AGENTS.md`](AGENTS.md) before contributing. In short: clean-room only;
