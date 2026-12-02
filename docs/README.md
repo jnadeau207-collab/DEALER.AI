@@ -11,6 +11,7 @@
 | Specs | [`spec/`](spec) | Spec template, golden scenarios (frozen once signed) |
 | UX | [`ux/`](ux) | Screen inventory, design system (D-03) |
 | Research | [`research/`](research) | Descriptive domain research R-01 … R-11 |
+| Product | [`product/`](product) | [Launch tenant profile](product/launch-tenant-profile.md) |
 | Strategy | [`strategy/positioning.md`](strategy/positioning.md) | Market, differentiation, pricing hypothesis |
 
 Precedence when documents disagree: AGENTS.md → core laws → doctrine →
@@ -32,3 +33,4 @@ contract must update the doctrine in the same change (AGENTS §5).
 - [R-12 Market archetypes & lessons](research/12-market-archetypes.md)
 - [R-13 UX: tablet selling, signing & documents](research/13-ux-tablet-signing-documents.md)
 - [R-14 Accounting depth](research/14-accounting-depth.md)
+- [R-15 Jurisdiction pack: Maine & New Hampshire](research/15-jurisdiction-maine-new-hampshire.md)

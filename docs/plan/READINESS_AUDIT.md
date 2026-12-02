@@ -3,6 +3,14 @@
 Status: **doctrine**. Date: 2026-12-02. Supersedes any implication in
 MASTER_PLAN that Tranche 1 may start.
 
+## 0. Update 2026-12-02
+Launch scope decided (DEC-01/02/03/13): SR1 Companies, Maine + New
+Hampshire, RV / trailers / powersports (incl. marine) / equipment / parts.
+G-A1 and G-A5 are partially closed. New gaps opened by the tenant profile:
+- G-C8: wholesale distribution (docks), containers, equipment rental and logistics dispatch modules are unspecified. S1 if in v1 (DEC-16).
+- G-D10: the cross-border ME/NH tax and registration engine (R-15) is unverified. S1.
+- G-J3: the migration source systems are unknown (Q-01). S1.
+
 ## 1. Verdict
 
 **No. Feature building must not start yet.**

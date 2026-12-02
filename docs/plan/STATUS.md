@@ -11,7 +11,7 @@ Gate (`PLATFORM_DEFINITION_PROGRAM.md` §4).
 
 | ID | Deliverable | State | Sign-off |
 |---|---|---|---|
-| D-00 | Program setup / design partners | not started | – |
+| D-00 | Program setup / design partners | launch tenant profiled; internal questions Q-01..Q-14 open | – |
 | D-01 | Product scope, personas, journeys | not started | – |
 | D-02 | Module specs | template only (`docs/spec/_TEMPLATE.md`) | – |
 | D-03 | UX definition | starter screen inventory; R-13 research | – |
@@ -37,3 +37,7 @@ Decisions: see `DECISIONS.md` (all open).
   definition program, agent build protocol, decision log, spec template,
   scenario format + exemplar, screen inventory. Named competitive study kept
   outside the repo.
+- 2026-12-02 — Launch tenant set: SR1 Companies (ME + NH; RV, trailers,
+  powersports incl. marine, equipment, parts). Public-source profile and
+  R-15 Maine/New Hampshire jurisdiction pack added; DEC-01/02/03/13 decided;
+  DEC-16..18 added.

@@ -14,8 +14,10 @@ units, service, rentals/storage and e-commerce together:
 - Golf carts / LSVs, trailers, RVs
 - Independent used-unit dealers
 
-Initial beachhead: northern-climate multi-line powersports + marine
-dealers (storage and seasonality make the full stack indispensable).
+Initial beachhead (DEC-01/02): multi-line northern New England groups
+selling RV, trailers, powersports (incl. boats/PWC/docks), equipment and
+parts across Maine and New Hampshire, starting with the launch tenant
+(`docs/product/launch-tenant-profile.md`).
 Franchise auto is explicitly out of scope at first.
 
 ## 2. What the incumbent class does well (the bar to clear)
